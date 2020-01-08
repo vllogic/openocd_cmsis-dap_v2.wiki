@@ -9,3 +9,6 @@
 7. ./bootstrap
 8. ./configure --build=i686-w64-mingw32 --host=i686-w64-mingw32
 9. make
+
+异常情况：error: "__USE_MINGW_ANSI_STDIO" redefined [-Werror]
+参考：https://github.com/kendryte/openocd-kendryte/wiki/Build-on-Windows#3-run-the-following-command-in-the-project-root-directory
