@@ -2,8 +2,10 @@
 * master: 官方镜像，git://git.code.sf.net/p/openocd/code
 * esp32: https://github.com/espressif/openocd-esp32
 * riscv: https://github.com/riscv/riscv-openocd
+* nuclei-cjtag: https://github.com/riscv-mcu/riscv-openocd
 * cmsis_dap_v2: 合并master分支与esp32分支，并增加CMSIS-DAP v2的支持
 * riscv_cmsis_dap_v2: 基于riscv分支，增加CMSIS-DAP v2的支持
+* nuclei-cjtag_cmsis_dap_v2: 基于nuclei-cjtag分支，增加CMSIS-DAP v2的支持
 
 # 构建Windows程序
 
