@@ -1,3 +1,10 @@
+# 分支说明：
+master: 官方镜像，git://git.code.sf.net/p/openocd/code
+esp32: https://github.com/espressif/openocd-esp32
+riscv: https://github.com/riscv/riscv-openocd
+cmsis_dap_v2: 合并master分支与esp32分支，并增加CMSIS-DAP v2的支持
+riscv_cmsis_dap_v2: 基于riscv分支，增加CMSIS-DAP v2的支持
+
 # 构建Windows程序
 
 1. 安装msys2-x86_64
@@ -10,5 +17,5 @@
 8. ./configure --build=i686-w64-mingw32 --host=i686-w64-mingw32
 9. make
 
-异常情况：error: "__USE_MINGW_ANSI_STDIO" redefined [-Werror]
+## 异常情况：error: "__USE_MINGW_ANSI_STDIO" redefined [-Werror]
 参考：https://github.com/kendryte/openocd-kendryte/wiki/Build-on-Windows#3-run-the-following-command-in-the-project-root-directory
